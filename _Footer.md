@@ -1,1 +1,1 @@
-<div style="background-color: #ccc;width: 100%;text-align:center;">yizhicheng</div>
+<div style="background-color: #ccc;width: 100%;text-align:center;color: red;">yizhicheng</div>
